@@ -1,5 +1,5 @@
 # PwFinalProject
-Port of the SelFinalProject study project (Selenium) to Playwright + pytest.
+End-to-end UI test automation project: a port of SelFinalProject (Selenium) to Playwright + pytest.
 
 ## Installation
 ```
